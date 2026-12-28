@@ -32,14 +32,10 @@ Currently expanding my knowledge of **Rust** and **Java**.
 
 ## 03 / GitHub activity
 
-<div align="center">
-
-<a href="https://github.com/nx8ttk?tab=repositories"><img src="https://img.shields.io/badge/VIEW_REPOSITORIES-171717?style=for-the-badge&logo=github&logoColor=white" alt="View repositories" /></a>
-
-
-<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=nx8ttk&bg_color=0d0d0d&color=b3b3b3&line=ffffff&point=808080&area=true&area_color=555555&hide_border=true" alt="GitHub contribution activity graph" />
-
-</div>
+<p align="center">
+  <img src="./profile/stats.svg" height="165" alt="GitHub statistics" />
+  <img src="./profile/top-langs.svg" height="165" alt="Most used languages" />
+</p>
 
 ## 04 / Connect
 

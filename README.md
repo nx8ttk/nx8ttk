@@ -34,8 +34,8 @@ Currently expanding my knowledge of **Rust** and **Java**.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nx8ttk&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=b3b3b3&icon_color=ffffff&rank_icon=github" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nx8ttk&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=b3b3b3" alt="Most used repository languages" />
+<a href="https://github.com/nx8ttk?tab=repositories"><img src="https://img.shields.io/badge/VIEW_REPOSITORIES-171717?style=for-the-badge&logo=github&logoColor=white" alt="View repositories" /></a>
+
 
 <img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=nx8ttk&bg_color=0d0d0d&color=b3b3b3&line=ffffff&point=808080&area=true&area_color=555555&hide_border=true" alt="GitHub contribution activity graph" />
 

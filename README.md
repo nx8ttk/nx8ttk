@@ -12,9 +12,7 @@
 
 ## About
 
-I'm **nx8**, a developer working with multiple programming languages and exploring new technologies.
-
-Currently expanding my knowledge of **Rust** and **Java**.
+I'm **nx8**, a developer working with multiple programming languages and exploring new technologies. I love **reverse engineering**.
 
 ## Tech stack
 
